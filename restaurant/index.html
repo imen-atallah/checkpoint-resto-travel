@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <title>El Restaurant</title>
+</head>
+<body>
+    <!-- header section -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">El Restaurant</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- hero section -->
+    <section class="hero d-flex align-items-center justify-content-center text-center text-white" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://lebua.com/wp-content/uploads/2023/07/44-Breeze-Angle-2-1-scaled-aspect-ratio-1366-768-scaled.jpg'); background-size: cover; background-position: center; height: 500px;">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4">Welcome to El Restaurant</h1>
+            <a href="#menu" class="btn btn-primary btn-lg">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- menu section -->
+    <section id="menu" class="menu py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold">Our Menu</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm" style="transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" class="card-img-top" alt="Burger">
+                        <div class="card-body">
+                            <h5 class="card-title">Deluxe Burger</h5>
+                            <p class="card-text">Juicy beef patty with fresh vegetables and special sauce.</p>
+                            <p class="text-primary fw-bold fs-5">$12.99</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm" style="transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                        <img src="https://www.thursdaynightpizza.com/wp-content/uploads/2020/05/overhead-finished-2_stamp-500x500.png" class="card-img-top" alt="Pizza">
+                        <div class="card-body">
+                            <h5 class="card-title">Margherita Pizza</h5>
+                            <p class="card-text">Classic pizza with tomato, mozzarella, and fresh basil.</p>
+                            <p class="text-primary fw-bold fs-5">$14.99</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm" style="transition: transform 0.2s;" onmouseover="this.style.transform='scale(1.05)'" onmouseout="this.style.transform='scale(1)'">
+                        <img src="https://leitesculinaria.com/wp-content/uploads/2024/04/spaghetti-carbonara-1200.jpg" class="card-img-top" alt="Pasta">
+                        <div class="card-body">
+                            <h5 class="card-title">Spaghetti Carbonara</h5>
+                            <p class="card-text">Authentic Italian pasta with creamy sauce and bacon.</p>
+                            <p class="text-primary fw-bold fs-5">$13.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- about us section -->
+    <section id="about" class="about-us py-5">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold">About Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="https://t3.ftcdn.net/jpg/01/76/53/16/360_F_176531615_IMeK9iN3RbN4QlmV19QBz9y3fpnGi75q.jpg" class="img-fluid" alt="About Us">
+                </div>
+                <div class="col-md-6">
+                    <p class="lead">At My Restaurant, we believe in serving delicious food made from the freshest ingredients. Our chefs are passionate about creating mouth-watering dishes that will delight your taste buds. Whether you're here for a casual meal or a special occasion, we strive to provide an unforgettable dining experience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+  
+<!-- contact section -->
+    <section id="contact" class="contact py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold">Contact Us</h2>
+            <form>
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" required style="border: 2px solid #858080; border-radius: 8px;">
+                </div>
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required style="border: 2px solid #858080; border-radius: 8px;">
+                </div>
+                <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="4" required style="border: 2px solid #858080; border-radius: 8px;"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit</button>
+            </form>
+        </div>
+    </section>
+<!-- footer section -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-2">&copy; 2023 El Restaurant. All rights reserved.</p>
+            <div>
+                <a href="#" class="text-white me-3"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
